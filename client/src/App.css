@@ -737,3 +737,265 @@ footer {
 .app-content {
   padding: 32px;
 }
+
+
+/* Projects Page */
+
+.projects-page {
+  color: #f8fafc;
+}
+
+.projects-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.projects-header h1 {
+  font-size: 30px;
+  margin: 0 0 8px;
+}
+
+.projects-header p {
+  color: #94a3b8;
+  margin: 0;
+}
+
+.create-project-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.create-project-btn:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 22px;
+}
+
+.project-card {
+  background: #111827;
+  border: 1px solid #1f2937;
+  border-radius: 14px;
+  padding: 24px;
+  transition: 0.2s;
+}
+
+.project-card:hover {
+  border-color: #3b82f6;
+  transform: translateY(-4px);
+}
+
+.project-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.project-category {
+  color: #60a5fa;
+  background: #1e3a5f;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 11px;
+}
+
+.project-status {
+  color: #34d399;
+  font-size: 11px;
+}
+
+.project-card h2 {
+  font-size: 19px;
+  margin: 0 0 8px;
+}
+
+.project-description {
+  color: #94a3b8;
+  font-size: 13px;
+  margin-bottom: 28px;
+}
+
+.project-progress-info {
+  display: flex;
+  justify-content: space-between;
+  color: #94a3b8;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.project-progress-info strong {
+  color: #f8fafc;
+}
+
+.project-progress-bar {
+  height: 7px;
+  background: #263449;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.project-progress-fill {
+  height: 100%;
+  background: #3b82f6;
+  border-radius: 20px;
+}
+
+.project-card-footer {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #1f2937;
+  margin-top: 24px;
+  padding-top: 18px;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.project-card-footer strong {
+  color: #e2e8f0;
+}
+
+/* Create Project Form */
+
+.project-form {
+  background: #111827;
+  border: 1px solid #334155;
+  border-radius: 14px;
+  padding: 26px;
+  margin-bottom: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 600px;
+}
+
+.project-form h2 {
+  color: #f8fafc;
+  font-size: 20px;
+  margin: 0 0 8px;
+}
+
+.project-form input,
+.project-form textarea,
+.project-form select {
+  width: 100%;
+  background: #0b1120;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 13px 15px;
+  color: #f8fafc;
+  font-size: 14px;
+  outline: none;
+  font-family: inherit;
+}
+
+.project-form input:focus,
+.project-form textarea:focus,
+.project-form select:focus {
+  border-color: #3b82f6;
+}
+
+.project-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.project-form select {
+  cursor: pointer;
+}
+
+.project-form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 5px;
+}
+
+.cancel-project-btn {
+  background: #1e293b;
+  color: #cbd5e1;
+  border: 1px solid #334155;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.cancel-project-btn:hover {
+  background: #334155;
+}
+
+/* Project Actions */
+
+.project-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.edit-project-btn,
+.delete-project-btn {
+  flex: 1;
+  padding: 9px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.edit-project-btn {
+  background: #252b3b;
+  color: #cbd5e1;
+  border: 1px solid #3b4255;
+}
+
+.edit-project-btn:hover {
+  background: #343c52;
+  color: #ffffff;
+}
+
+.delete-project-btn {
+  background: rgba(239, 68, 68, 0.1);
+  color: #f87171;
+  border: 1px solid rgba(239, 68, 68, 0.25);
+}
+
+.delete-project-btn:hover {
+  background: rgba(239, 68, 68, 0.2);
+  border-color: #ef4444;
+}
+
+.project-status-select {
+  background: #252b3b;
+  color: #a5b4fc;
+  border: 1px solid #3b4255;
+  border-radius: 20px;
+  padding: 6px 10px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  outline: none;
+}
+
+.project-status-select:focus {
+  border-color: #818cf8;
+}
+
+.project-status-select option {
+  background: #1e2433;
+  color: #ffffff;
+}
